@@ -156,7 +156,7 @@ test.describe('Login', () => {
         await expect(resetPassword.troubleLoggingIn).toBeVisible();
     });
 
-    test('TC7 User can navigate to signup page', async ({ 
+    test('TC8 User can navigate to signup page', async ({ 
         page,
         landingPage,
         loginPage,
@@ -177,7 +177,7 @@ test.describe('Login', () => {
         await expect(signUp.signUpText).toBeVisible();
     });
 
-    test('TC8 User can toggle visibility', async ({ 
+    test('TC9 User can toggle visibility', async ({ 
         page,
         landingPage,
         loginPage,

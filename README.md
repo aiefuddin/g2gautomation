@@ -153,7 +153,7 @@ npx playwright show-report
 
 ## Results
 
-[Test results](./TestResult.png)
+[Test results](./TestResult2.png)
 [Test execution](./testexecution.mp4)
 
 ---
