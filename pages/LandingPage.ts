@@ -21,8 +21,9 @@ export class LandingPage extends BasePage {
         await this.page.goto('/');
     }
 
-    async openLogin() {
+    async openLogin(): Promise<void> {
         await this.loginSignUpLink.click();
+        await this.page.waitForURL(/\/login/i);
     }
 
 }
