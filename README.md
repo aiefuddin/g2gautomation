@@ -18,6 +18,9 @@ Test suite covers such areas as:
 - Third-party authentication navigation
 - This automation is purposely not trying to **bypass** any production security controls.
 
+For detailed Login and Sign-Up flow analysis, validation observations, automation blockers, and QA environment strategy, see:
+[Flow Documentation](./FlowDocumentation.md)
+
 ---
 
 ## Tech Stack
@@ -357,5 +360,3 @@ A separate flow documentation file contains:
 - MFA and OTP considerations
 - Anti-abuse protection observations
 - Strategy for full end-to-end authentication testing in a dedicated QA environment
-
-See `FlowDocumentation.md` for the detailed flow analysis and test strategy.
