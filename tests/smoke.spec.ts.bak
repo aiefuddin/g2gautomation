@@ -1,0 +1,46 @@
+import { test, expect } from '@playwright/test';
+import { LandingPage } from '../pages/LandingPage';
+
+test.describe('Landing Page', () => {
+
+    test('User can open G2G homepage', async ({ page }) => {
+
+        // Arrange
+        const landingPage = new LandingPage(page);
+
+        // Act
+        await landingPage.goto();
+
+        // Assert
+        await expect(page).toHaveURL(/g2g\.com/);
+
+        await expect(landingPage.loginSignUpLink).toBeVisible();
+
+    });
+
+    test
+
+});
+
+test('Just for debugging Locator', async ({ page }) => {
+
+    await page.goto('/');
+
+    await page.getByRole('link', { name: 'Login / Sign up' }).click();
+
+    const emailTextbox = page.locator('[data-attr="username-input"]');
+    const passwordTextbox = page.locator('input[type="password"]');
+    //const passwordTextbox = page.getByRole('textbox', { name: 'visibility_offThis field is required' });
+
+
+
+    await passwordTextbox.fill('zsasdsd');
+    await page.getByText('visibility_off').click();
+    await page.getByText('visibility').click();
+    //await page.getByRole('link', {name: 'Sign up'}).click();
+
+        
+
+    await page.pause();
+
+ });
