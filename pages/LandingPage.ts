@@ -23,6 +23,7 @@ export class LandingPage extends BasePage {
 
     async openLogin(): Promise<void> {
         await this.loginSignUpLink.click();
+        //adding this code to reduce flakiness when tested on other devices
         await this.page.waitForURL(/\/login/i);
     }
 

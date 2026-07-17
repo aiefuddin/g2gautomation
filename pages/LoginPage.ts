@@ -58,6 +58,7 @@ export class LoginPage extends BasePage {
     //Navigation
     async navigateToSignUp(): Promise<void> {
         await this.signUpLink.click();
+         //adding this code to reduce flakiness when tested on other deviecs
         await this.page.waitForURL(/\/signup/i);
     }
 
