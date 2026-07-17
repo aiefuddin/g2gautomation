@@ -151,6 +151,13 @@ npx playwright show-report
 
 ---
 
+## Results
+
+[Test results](./TestResult.png)
+[Test execution](./testexecution.mp4)
+
+---
+
 ## Test Coverage
 
 ### Login
