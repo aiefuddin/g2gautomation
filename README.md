@@ -92,7 +92,7 @@ git clone https://github.com/aiefuddin/g2gautomation
 Navigate into the project directory:
 
 ```bash
-cd g2gtest
+cd g2gautomation
 ```
 
 Install project dependencies:
